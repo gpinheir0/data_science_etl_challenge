@@ -1,0 +1,5 @@
+id,inoice_status,invoice_amount,news_id,news_icon,news_description
+1,Paid,4,1,https://server_url/icons/credit.svg,Great job! Keeping all payments up to date strengthens your financial reliability.
+2,Outstanding,2,2,https://server_url/icons/credit.svg,You have pending invoices. Paying them soon helps keep your finances on track.
+3,Overdue,3,3,https://server_url/icons/credit.svg,Some invoices are overdue. Please review them to avoid potential financial impacts.
+4,Past due,1,4,https://server_url/icons/credit.svg,Urgent attention needed: a past due invoice was identified. Acting now helps protect your credit.
